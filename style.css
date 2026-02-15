@@ -1,0 +1,112 @@
+.main{
+    background-color: yellowgreen;
+    padding-bottom: 20px;
+}
+.main2{
+    background-color: rgb(204, 154, 30);
+    padding-top: 20px;
+    
+}
+.container{
+    margin-right: 200px;
+    margin-left: 200px;
+}
+.container4{
+    margin-right: 200px;
+    margin-left: 200px;
+}
+img{
+    width: 40px;
+    height: 35px;
+    color: rgb(174, 250, 55);
+
+}
+.container2{
+    display:flex ;
+    margin-right: 200px;
+    margin-left: 200px;
+    padding-bottom: -20px;
+    padding-top: -20px;
+    gap: 10px;
+        margin-bottom: 0px;
+
+}
+h1{
+    margin-top: 0px;
+    color: rgb(174, 250, 55);
+}
+.pp{
+        color: rgb(174, 250, 55);
+}
+h2{
+    padding-bottom: 0px;
+}
+.container3{
+    padding-top: 1px;
+     margin-right: 200px;
+    margin-left: 200px;
+
+}
+
+h4{
+    padding-top: 5px;
+    color: rgb(196, 186, 176);
+}
+h3{
+    text-align: left;
+    color: grey;
+}
+.heading{
+    color: rgb(60, 142, 209);
+}
+.hello1{
+    color:white;
+    width:303px;
+    text-align:center;
+    color:white;
+    padding-bottom: 0px;
+}
+
+.hello2{
+    width:300px;
+    height:100px;
+    background-color:rgb(238, 238, 238);
+    text-align: center;
+    padding-top: 75px;
+
+}
+p{
+    text-align: left;
+        color: grey;
+}
+.div3{
+    display: flex; margin-left: 200px; margin-right: 200px; gap: 20px;
+}
+.p1{
+    color: black;
+}
+.hello4{
+    color:white;
+    width:30px;
+    text-align:center;
+    color:white;
+    padding-bottom: 0px;
+}
+.heading3{
+    margin-top: 2px;
+    color: black;
+}
+
+.hello3{
+    width:30px;
+    height:100px;
+    background-color: rgb(170, 168, 168);
+    text-align: center;
+    padding-top: 75px;
+
+}
+.p-last{
+        color: rgb(60, 142, 209);
+        margin-bottom: 0px;
+
+}
